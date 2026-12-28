@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
-    "@antfu/ni": "^30.6.0",
+    "@antfu/ni": "^30.7.0",
     "@types/vscode": "^1.150.0",
     "@vscode/vsce": "4.1.1",
     "bumpp": "^12.3.0",
@@ -28,7 +28,7 @@
     "eslint-factory": "^0.1.2",
     "ofetch": "^1.5.1",
     "ovsx": "^1.5.0",
-    "tsdown": "^0.23.10",
+    "tsdown": "^0.23.11",
     "typescript": "^6.0.3",
     "vsxpub": "^0.2.0"
   }
